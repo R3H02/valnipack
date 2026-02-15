@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Valni Patchwork · Artesanato em Retalhos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- MODAL ZOOM (aparece ao clicar na imagem) -->
+    <div id="modalZoom" class="modal-zoom" onclick="fecharModal()">
+        <span class="fechar-modal" onclick="fecharModal(event)">&times;</span>
+        <img id="imagemZoom" class="modal-conteudo" src="" alt="Zoom da peça">
+        <div id="legendaZoom" class="modal-legenda"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="logo-marca">
+                <div class="logo-icone">
+                    <!-- FOTO REAL DA VALNI NO LUGAR DO EMOJI -->
+                    <img src="imagens/coração.jpg" alt="Valni Patchwork">
+                </div>
+                <h1 class="logo-titulo">
+                    Valni <span>Patchwork</span>
+                </h1>
+            </div>
+            <div class="header-sub">
+                ✂️ Arte em retalhos desde 2002 · Peças que contam histórias
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SOBRE -->
+        <section>
+            <div class="container">
+                <div class="sobre-card">
+                    <div class="sobre-conteudo">
+                        <h2 class="section-title">Sobre Valni</h2>
+                        <p>
+                            🧵❤️ Cada retalho tem uma história. Há mais de 20 anos, costuro memórias e afeto em cada peça. Do corte à costura, tudo é feito com calma, dedicação e amor — como antigamente.
+                        </p>
+                        <p>
+                            🌼✨ Meu ateliê é um espaço de criação tranquila. Atendo cada encomenda como se fosse para minha própria casa: com capricho, cor e aconchego. Peças únicas, feitas à mão para aquecer lares e corações.
+                        </p>
+                        <div class="assinatura">
+                            — Valni, artesã
+                        </div>
+                    </div>
+                    <div class="sobre-imagem">
+                        <div class="icone-artesao">
+                            👵🏻🧵
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section class="galeria">
+            <div class="container">
+                <h2 class="section-title section-title-center">
+                    🛍️ Peças em Destaque
+                </h2>
+                
+                <div class="grid-galeria">
+                    
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/bolsa.jpg');"
+                             onclick="abrirZoom('imagens/bolsa.jpg', '🍂 Bolsa Floral · Patchwork em tons suaves')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Bolsa</div>
+                            <div class="produto-desc">
+                                Feita à mão com squares coloridos
+                                <br><small style="color: var(--terracota);">clique na foto</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/chapeu.jpg');"
+                             onclick="abrirZoom('imagens/chapeu.jpg', '🍂 Chapéus de Crochê · Modelo leve e confortável')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Chapéus de Crochê</div>
+                            <div class="produto-desc">
+                                Leve, confortável e estiloso
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/pelucia.jpg');"
+                             onclick="abrirZoom('imagens/pelucia.jpg', '🍂 Bonecos de Páscoa · Acabamento delicado')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Bonecos de Páscoa</div>
+                            <div class="produto-desc">
+                                Acabamento delicado e toque macio
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/pano.jpg');"
+                             onclick="abrirZoom('imagens/pano.jpg', '🍂 Pano de Prato Decorativo · Funcional e decorativo')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Pano de Prato</div>
+                            <div class="produto-desc">
+                                Funcional e decorativo
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/bolsa2.jpg');"
+                             onclick="abrirZoom('imagens/bolsa2.jpg', '🍂 Bolsa Infantil · Estruturada e forrada')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Bolsa Infantil</div>
+                            <div class="produto-desc">
+                                Estruturada e forrada
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/chapeu2.jpg');"
+                             onclick="abrirZoom('imagens/chapeu2.jpg', '🍂 Chapéu Infantil · Modelo leve e confortável')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Chapéu Infantil</div>
+                            <div class="produto-desc">
+                                Modelo leve e confortável
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/pelucias.jpg');"
+                             onclick="abrirZoom('imagens/pelucias.jpg', '🍂 Bonecos de Tecido · Enchimento macio')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Bonecos de Tecido</div>
+                            <div class="produto-desc">
+                                Feito à mão com enchimento macio
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-item">
+                        <div class="produto-imagem" 
+                             style="background-image: url('imagens/pano2.jpg');"
+                             onclick="abrirZoom('imagens/pano2.jpg', '🍂 Peça Decorativa · Ideal para decoração')">
+                        </div>
+                        <div class="produto-legenda">
+                            <div class="produto-titulo">🍂 Peça Decorativa</div>
+                            <div class="produto-desc">
+                                Ideal para decoração ou uso leve
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section>
+            <div class="container">
+                <h2 class="section-title section-title-center">
+                    📬 Fale com Valni
+                </h2>
+                
+                <div class="contato-wrapper">
+                    <div class="contato-info">
+                        <h3>✨ Atendimento com escuta e cuidado</h3>
+                        <p>
+                            Respondo pessoalmente de segunda a sexta, das 9h às 18h. Fique à vontade para enviar uma mensagem — seu pedido será tratado com calma e atenção.
+                        </p>
+                        
+                        <ul class="dados-contato">
+                            <li>
+                                <span class="icone-bg">📲</span>
+                                <span><strong>(11) 99620-9710</strong> (WhatsApp)</span>
+                            </li>
+                            <li>
+                                <span class="icone-bg">📧</span>
+                                <span>valni.arte@email.com</span>
+                            </li>
+                            <li>
+                                <span class="icone-bg">📍</span>
+                                <span>São Paulo · atendimento online</span>
+                            </li>
+                        </ul>
+
+                        <div class="botoes-acoes">
+                            <a href="https://wa.me/5511996209710" target="_blank" class="btn btn-whatsapp">
+                                📱 WhatsApp
+                            </a>
+                            <a href="https://www.instagram.com/valnipatchworkartesanato?igsh=MWMydjNhZDNtaXpibw==" target="_blank" class="btn btn-instagram">
+                                📷 Instagram
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contato-imagem">
+                        <div class="icone-contato-grande">
+                            🧶
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                Valni Patchwork ✦
+            </div>
+            <div class="footer-divider"></div>
+            <p class="footer-desc">
+                Feito à mão com retalhos, paciência e tradição. ❤️‍🩹 Cada ponto é exclusivo, cada peça tem um pedaço do meu afeto.
+            </p>
+            <div class="footer-produtos">
+                <span>🧺 Colchas</span>
+                <span>🛋️ Almofadas</span>
+                <span>🎁 Kits presente</span>
+                <span>👶 Enxoval</span>
+                <span>🧵 Bicos e crochê</span>
+            </div>
+            <p style="font-size: 14px; opacity: 0.9; margin-top: 8px;">© 2026 Valni Patchwork · Ateliê oficial</p>
+            <p style="font-size: 13px; margin-top: 16px; opacity: 0.8;">✂️ site feito com carinho para guardar memórias</p>
+        </div>
+    </footer>
+</body>
+</html>
